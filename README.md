@@ -2,6 +2,7 @@
 
 **Ejemplo de consola para estudiar transferencia de datos con SqlBulkCopy en .NET 8.**
 
+![Tecnología · C# + SQL Server](https://img.shields.io/badge/Tecnolog%C3%ADa-C%23%20%2B%20SQL%20Server-34465A?style=flat-square)
 [![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/SqlBulkCopy-Adapter-CSharp)
 
 [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
